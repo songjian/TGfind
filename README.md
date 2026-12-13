@@ -1,4 +1,4 @@
-# TGFind
+# TGfind
 
 **Global discovery, search, and analytics for public Telegram channels, groups, and bots.**
 
@@ -6,11 +6,11 @@ English | [简体中文](./README.zh-CN.md)
 
 🌐 Website: [tgfind.io](https://tgfind.io) · 𝕏 Updates: [@songjian_dev](https://x.com/songjian_dev)
 
-> This repository is the public overview and feedback hub for **TGFind**. It does not contain source code.
+> This repository is the public overview and feedback hub for **TGfind**. It does not contain source code.
 
 ---
 
-## Why TGFind?
+## Why TGfind?
 
 Telegram has become one of the most important real-time information networks in the world—spanning breaking news, regional reporting, cybersecurity, technology, finance, and niche communities. Yet researching or discovering public content on Telegram remains surprisingly difficult:
 
@@ -20,14 +20,14 @@ Telegram has become one of the most important real-time information networks in 
 - When channels reference each other or suddenly get banned or restricted on iOS/Android, that context disappears quickly.
 - Language barriers make cross-regional research slow and fragmented.
 
-**TGFind is built to solve these everyday discovery and research problems—using public Telegram data only.**
+**TGfind is built to solve these everyday discovery and research problems—using public Telegram data only.**
 
 ---
 
-## Problems TGFind Solves
+## Problems TGfind Solves
 
 ### 1. Discovering Relevant Public Communities
-Instead of guessing usernames in Telegram's native search, TGFind organizes **1.6M+ public channels, groups, bots, and Mini Apps** across **190+ countries and regions**.
+Instead of guessing usernames in Telegram's native search, TGfind organizes **1.6M+ public channels, groups, bots, and Mini Apps** across **190+ countries and regions**.
 - Filter by country, category, subscriber count, 7-day / 30-day growth, verification status, and quality rating.
 - Use **AI Universal Search** to describe the audience, topic, or language you are looking for in plain natural language.
 
@@ -57,7 +57,7 @@ Public Telegram spans dozens of languages and regions.
 
 ---
 
-## Who Uses TGFind?
+## Who Uses TGfind?
 
 - **OSINT Researchers, Analysts & Journalists** — mapping public Telegram ecosystems, tracing inbound mentions, monitoring restrictions, and searching cross-language discussions.
 - **Partnerships & Marketing Teams** — vetting channel authenticity, engagement health, and real reach before collaborating or sponsoring.
@@ -67,14 +67,14 @@ Public Telegram spans dozens of languages and regions.
 
 ## Scope & Transparency
 
-- **Public data only**: TGFind focuses strictly on publicly accessible Telegram channels, groups, bots, and public posts. It does not access private chats or private groups.
+- **Public data only**: TGfind focuses strictly on publicly accessible Telegram channels, groups, bots, and public posts. It does not access private chats or private groups.
 - **Easy to try**: Browse rankings and directories directly at [tgfind.io](https://tgfind.io). New accounts also receive a **free 30-day Pro trial** to test deeper analytics, post search, traffic sources, and restriction tracking.
 
 ---
 
 ## Feedback & Feature Requests
 
-Have a research workflow that TGFind could make easier? Found a missing public channel or an issue?
+Have a research workflow that TGfind could make easier? Found a missing public channel or an issue?
 
 - **Submit a missing public channel/group/bot**: [tgfind.io/en/submit](https://tgfind.io/en/submit)
 - **Feature requests & feedback**: Open an issue right here in this repository
