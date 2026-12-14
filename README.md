@@ -46,6 +46,8 @@ Instead of guessing usernames in Telegram's native search, TGfind organizes **1.
 
 ![TGfind Live Ecosystem Rankings](./assets/live-rankings.png)
 
+![TGfind AI Universal Search](./assets/ai-search.png)
+
 ### 2. Finding Public Discussions as They Happen
 When you need to see which public channels are talking about a specific event, topic, keyword, or link:
 - **Post Search** lets you search across public channel and group posts.
@@ -68,6 +70,8 @@ Subscriber counts alone can be misleading.
 ### 5. Monitoring Channel Bans and Platform Restrictions
 Public channels frequently face regional or platform-level enforcement.
 - **Bans & Restrictions Monitor** tracks public channels, groups, and bots recently restricted on iOS, Android, or across all platforms, as well as banned or deleted entities, with detection timestamps and reasons.
+
+![TGfind Bans & Restrictions Monitor](./assets/bans-monitor.png)
 
 ### 6. Researching Across Languages & Organizing Watchlists
 Public Telegram spans dozens of languages and regions.
