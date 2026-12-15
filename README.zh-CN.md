@@ -59,4 +59,4 @@ TGfind 仅索引 Telegram 公开数据，不读取私人聊天或私密群组。
 
 由[宋健](https://songjian.org/)开发与维护 · [GitHub](https://github.com/songjian) · [X](https://x.com/songjian_dev) · [邮件](mailto:hi@songjian.org)
 
-相关项目 · [Telefast](https://telefast.org/) 提供 Telegram 公开数据的分布式采集与同步服务。
+相关项目 · [Telefast](https://telefast.org/) 提供 Telegram 公开数据的分布式采集与同步服务。 [查看接入指南](https://github.com/songjian/telefast-api/blob/main/README.zh-CN.md)

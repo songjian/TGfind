@@ -59,4 +59,4 @@ This repository hosts product documentation and feedback. The application source
 
 Built by [Songjian](https://songjian.org/) · [GitHub](https://github.com/songjian) · [X](https://x.com/songjian_dev) · [Email](mailto:hi@songjian.org)
 
-Related project · [Telefast](https://telefast.org/) for distributed Telegram data collection and sync.
+Related project · [Telefast](https://telefast.org/) for distributed Telegram data collection and sync. [Integration guide](https://github.com/songjian/telefast-api)
