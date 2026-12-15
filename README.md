@@ -1,113 +1,62 @@
-# TGfind
+<div align="center">
 
-**Global discovery, search, and analytics for public Telegram channels, groups, and bots.**
+<h1><img src="./assets/tgfind.svg" width="36" height="36" align="absmiddle" alt=""> TGfind</h1>
 
-English | [简体中文](./README.zh-CN.md)
+**Find public Telegram channels, check audience growth, and trace shared posts.**
 
-🌐 Website: [tgfind.io](https://tgfind.io) · 𝕏 Updates: [@songjian_dev](https://x.com/songjian_dev) · 👤 Maintainer: [@songjian](https://github.com/songjian)
+[**Open TGfind**](https://tgfind.io/en) · [AI search](https://tgfind.io/en/ai-search) · [Search posts](https://tgfind.io/en/posts) · [简体中文](./README.zh-CN.md)
 
-> This repository is the public overview and feedback hub for **TGfind**. It does not contain source code.
+**1.6M+** indexed channels, groups, bots, and Mini Apps · **80K+** daily pageviews · **3M+** daily requests
 
-![TGfind Homepage — Discover & Analyze 1.6M+ Telegram Communities](./assets/home-hero.png)
+</div>
 
----
+## Would you sponsor this channel?
 
-## Quick Links
+In this snapshot, Major Community had **9.21 million subscribers** but lost **243,700 net subscribers in seven days**. The dashboard shows no figure for average 24-hour views. How would you estimate the reach of a sponsored post?
 
-| Area | Link |
-| :--- | :--- |
-| **Directories & Rankings** | [Channels](https://tgfind.io/en/channels) · [Groups](https://tgfind.io/en/groups) · [Bots & Mini Apps](https://tgfind.io/en/bots) |
-| **Search & Monitoring** | [AI Universal Search](https://tgfind.io/en/ai-search) · [Post Search](https://tgfind.io/en/posts) · [Bans & Restrictions](https://tgfind.io/en/restrictions) |
-| **Free Creator Tools** | [Tools Hub](https://tgfind.io/en/tools) · [Username Checker](https://tgfind.io/en/tools/telegram-username-checker) · [AI Banner Maker](https://tgfind.io/en/tools/ai-banner-maker) · [Logo Maker](https://tgfind.io/en/tools/channel-logo-maker) · [Title & Bio Generator](https://tgfind.io/en/tools/channel-title-description-generator) |
-| **Resources & AI Indexing** | [Blog](https://tgfind.io/en/blog) · [Submit a Channel](https://tgfind.io/en/submit) · [llms.txt](https://tgfind.io/llms.txt) |
+| Subscriber history | Mentions and forwards |
+| :---: | :---: |
+| [![Major Community subscriber count, seven-day change, and 30-day trend](./assets/channel-analytics.png)](./assets/channel-analytics.png) | [![Referring channels and links to the original public posts](./assets/traffic-sources.png)](./assets/traffic-sources.png) |
 
----
+1. **Find comparable channels.** Try “English-language channels about Telegram games” in [AI search](https://tgfind.io/en/ai-search). Filter the [directory](https://tgfind.io/en/channels) by topic, country, or growth.
+2. **Compare readership.** If the average is missing, check views on recent posts of similar age. Compare those figures across channels. A drop in subscribers alone cannot establish fraud.
+3. **Follow the links.** Open the source posts behind mentions and forwards. Check whether several candidates regularly share the same material before booking multiple placements.
 
-## Why TGfind?
+<details>
+<summary><strong>More screenshots</strong> · Home, rankings, AI search, and restrictions</summary>
 
-Telegram has become one of the most important real-time information networks in the world—spanning breaking news, regional reporting, cybersecurity, technology, finance, and niche communities. Yet researching or discovering public content on Telegram remains surprisingly difficult:
+[![TGfind search and directory](./assets/home-hero.png)](https://tgfind.io/en)
+[![Seven-day growth rankings](./assets/live-rankings.png)](https://tgfind.io/en/channels)
+[![Finding channels with a natural-language query](./assets/ai-search.png)](https://tgfind.io/en/ai-search)
+[![Recent platform restrictions](./assets/bans-monitor.png)](https://tgfind.io/en/restrictions)
 
-- Native search rarely surfaces communities unless you already know the exact `@username`.
-- There is no native way to search across public posts by timeframe, reach, or forward velocity.
-- It is hard to tell whether a channel's audience is organic or inflated with fake subscribers.
-- When channels reference each other or suddenly get banned or restricted on iOS/Android, that context disappears quickly.
-- Language barriers make cross-regional research slow and fragmented.
+</details>
 
-**TGfind is built to solve these everyday discovery and research problems—using public Telegram data only.**
+## Explore public Telegram data
 
----
+| Task | Where to start |
+| --- | --- |
+| Track a topic or URL | [Search posts](https://tgfind.io/en/posts) by date and sort by views, forwards, or engagement. |
+| Build a shortlist | Browse [channels](https://tgfind.io/en/channels), [groups](https://tgfind.io/en/groups), and [bots](https://tgfind.io/en/bots). Save collections or export CSV files. |
+| Check availability | Review [bans and restrictions](https://tgfind.io/en/restrictions) across iOS, Android, and other platforms. |
+| Launch a channel | Use the [free creator tools](https://tgfind.io/en/tools) to check a username or make a logo and banner. |
 
-## Problems TGfind Solves
+Browse rankings without an account. New accounts include a [30-day Pro trial](https://tgfind.io/en/register).
 
-### 1. Discovering Relevant Public Communities
-Instead of guessing usernames in Telegram's native search, TGfind organizes **1.6M+ public channels, groups, bots, and Mini Apps** across **190+ countries and regions**.
-- Filter by country, category, subscriber count, 7-day / 30-day growth, verification status, and quality rating.
-- Use **AI Universal Search** to describe the audience, topic, or language you are looking for in plain natural language.
+## How it works
 
-![TGfind Live Ecosystem Rankings](./assets/live-rankings.png)
+TGfind indexes public Telegram data only. Private chats and private groups are excluded.
 
-![TGfind AI Universal Search](./assets/ai-search.png)
+- Distributed collectors fetch new posts. Historical snapshots let you compare subscriber counts over time.
+- Full-text search finds specific phrases and links. AI search matches audience descriptions to channels. Summaries are available in 10 languages.
+- Cloudflare Workers serve the web interface at the edge. R2 stores media assets.
 
-### 2. Finding Public Discussions as They Happen
-When you need to see which public channels are talking about a specific event, topic, keyword, or link:
-- **Post Search** lets you search across public channel and group posts.
-- Narrow results by time window (24 hours, 7 days, 30 days) and sort by recency, views, forwards, or interactions.
+## Feedback and contact
 
-### 3. Tracing Mentions, Forwards, and Community Connections
-Public Telegram ecosystems grow through cross-mentions and forwards.
-- **Traffic Sources & Mentions** shows which external public channels mention or forward a given channel across 24-hour, 7-day, 30-day, and all-time windows—with direct links back to the source posts.
-- **Similar Communities** helps you pivot from one known channel to related ones in the same niche.
+This repository hosts product documentation and feedback. The application source code is private.
 
-![TGfind Traffic Sources & Inbound Mentions](./assets/traffic-sources.png)
+[Report a bug](https://github.com/songjian/TGfind/issues/new?template=bug-report.md) · [Request a feature](https://github.com/songjian/TGfind/issues/new?template=feature-request.md) · [Submit a missing community](https://tgfind.io/en/submit)
 
-### 4. Distinguishing Real Engagement from Fake Subscribers
-Subscriber counts alone can be misleading.
-- Track historical **subscriber growth curves** (7d / 30d / 90d / all-time) alongside average post views and engagement rates (**ERR / ERR24**).
-- **Subscriber Authenticity & Risk Assessment** evaluates abnormal engagement drops, sudden drawdowns, graph isolation, and artificial view patterns so researchers and partners can spot suspicious channels quickly.
+Built by [Songjian](https://songjian.org/) · [GitHub](https://github.com/songjian) · [X](https://x.com/songjian_dev) · [Email](mailto:hi@songjian.org)
 
-![TGfind Channel Analytics, Authenticity Assessment & Growth Curves](./assets/channel-analytics.png)
-
-### 5. Monitoring Channel Bans and Platform Restrictions
-Public channels frequently face regional or platform-level enforcement.
-- **Bans & Restrictions Monitor** tracks public channels, groups, and bots recently restricted on iOS, Android, or across all platforms, as well as banned or deleted entities, with detection timestamps and reasons.
-
-![TGfind Bans & Restrictions Monitor](./assets/bans-monitor.png)
-
-### 6. Researching Across Languages & Organizing Watchlists
-Public Telegram spans dozens of languages and regions.
-- Browse the platform and read **AI-generated channel summaries & diagnostics** in **10 languages**: English, Russian, Persian, Arabic, Simplified Chinese, Japanese, Korean, Vietnamese, Spanish, and Portuguese (with native RTL layout for Arabic and Persian).
-- Save communities into **Collections** (private watchlists or shareable public lists) and export structured **CSV** files for offline analysis.
-
----
-
-## Who Uses TGfind?
-
-- **OSINT Researchers, Analysts & Journalists** — mapping public Telegram ecosystems, tracing inbound mentions, monitoring restrictions, and searching cross-language discussions.
-- **Partnerships & Marketing Teams** — vetting channel authenticity, engagement health, and real reach before collaborating or sponsoring.
-- **Community Operators & Creators** — discovering active niche channels, groups, and bots without wading through spam, plus accessing free creator utilities ([Username Checker](https://tgfind.io/en/tools/telegram-username-checker), [AI Banner Maker](https://tgfind.io/en/tools/ai-banner-maker), [Channel Logo Maker](https://tgfind.io/en/tools/channel-logo-maker), and [Title & Description Generator](https://tgfind.io/en/tools/channel-title-description-generator)).
-
----
-
-## Scale & Engineering Overview
-
-- **Live Scale:** **1.6M+** indexed public communities across **190+** countries and regions, serving **80K+ daily pageviews** and **3M+ daily requests** globally.
-- **Edge-First Delivery:** Cloud-edge architecture powered by Cloudflare Workers and R2 for low-latency global browsing across 10 languages and native RTL layouts.
-- **Search & Intelligence Pipeline:** Hybrid full-text and natural-language AI search, automated 10-language AI summaries, cross-channel mention attribution, and `ERR / ERR24` authenticity & risk scoring.
-- **Maintainer:** Architected and maintained by [@songjian](https://github.com/songjian).
-
----
-
-## Scope & Transparency
-
-- **Public data only**: TGfind focuses strictly on publicly accessible Telegram channels, groups, bots, and public posts. It does not access private chats or private groups.
-- **Easy to try**: Browse rankings and directories directly at [tgfind.io](https://tgfind.io). New accounts also receive a **free 30-day Pro trial** to test deeper analytics, post search, traffic sources, and restriction tracking.
-
----
-
-## Feedback & Feature Requests
-
-Have a research workflow that TGfind could make easier? Found a missing public channel or an issue?
-
-- **Submit a missing public channel/group/bot**: [tgfind.io/en/submit](https://tgfind.io/en/submit)
-- **Feature requests & bug reports**: Open an issue right here in this repository
-- **Follow updates / DM**: [@songjian_dev](https://x.com/songjian_dev) on X
+Related project · [Telefast](https://telefast.org/) for distributed Telegram data collection and sync.

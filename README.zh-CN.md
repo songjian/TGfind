@@ -1,112 +1,62 @@
-# TGfind
+<div align="center">
 
-**面向全球公开 Telegram 频道、群组与机器人的发现、搜索与数据分析平台。**
+<h1><img src="./assets/tgfind.svg" width="36" height="36" align="absmiddle" alt=""> TGfind</h1>
 
-[English](./README.md) | 简体中文
+**发现 Telegram 公开频道，分析订阅增长，追踪帖子传播。**
 
-🌐 官网：[tgfind.io](https://tgfind.io) · 𝕏 动态：[@songjian_dev](https://x.com/songjian_dev) · 👤 维护者：[@songjian](https://github.com/songjian)
+[**打开 TGfind**](https://tgfind.io/zh-hans) · [AI 搜索](https://tgfind.io/zh-hans/ai-search) · [搜索帖子](https://tgfind.io/zh-hans/posts) · [English](./README.md)
 
-> 本仓库仅用于 **TGfind** 的产品介绍与公开反馈收集，不包含任何源码。
+收录 **160 万+** 频道、群组、机器人和小程序 · 日均浏览量 **8 万+** · 日均请求量 **300 万+**
 
-![TGfind 首页 — 发现与分析 160 万+ Telegram 公开社区](./assets/home-hero.png)
+</div>
 
----
+## 这个频道值得投放吗？
 
-## 快捷入口
+截图中的 Major Community 有 **921 万订阅者**，7 天内净减少了 **24.37 万人**。页面没有显示帖子发布后 24 小时的平均阅读量。要估算一条推广帖能有多少人看，可以从哪里入手？
 
-| 模块 | 直达链接 |
-| :--- | :--- |
-| **目录与排行榜** | [频道榜](https://tgfind.io/zh-hans/channels) · [群组榜](https://tgfind.io/zh-hans/groups) · [机器人与 Mini Apps](https://tgfind.io/zh-hans/bots) |
-| **搜索与监控** | [AI 智能搜索](https://tgfind.io/zh-hans/ai-search) · [公开帖子搜索](https://tgfind.io/zh-hans/posts) · [封禁与限制监控](https://tgfind.io/zh-hans/restrictions) |
-| **免费创作者工具** | [工具合集](https://tgfind.io/zh-hans/tools) · [用户名可用性检查](https://tgfind.io/zh-hans/tools/telegram-username-checker) · [AI 横幅制作](https://tgfind.io/zh-hans/tools/ai-banner-maker) · [频道 Logo 制作](https://tgfind.io/zh-hans/tools/channel-logo-maker) · [标题与简介生成](https://tgfind.io/zh-hans/tools/channel-title-description-generator) |
-| **资源与 AI 索引** | [博客](https://tgfind.io/zh-hans/blog) · [提交收录](https://tgfind.io/zh-hans/submit) · [llms.txt](https://tgfind.io/llms.txt) |
+| 订阅变化 | 提及与转发 |
+| :---: | :---: |
+| [![Major Community 的订阅人数、7 天净增长和 30 天趋势](./assets/channel-analytics.png)](./assets/channel-analytics.png) | [![提及该频道的社区与原帖链接](./assets/traffic-sources.png)](./assets/traffic-sources.png) |
 
----
+1. **找同类频道。** 在 [AI 搜索](https://tgfind.io/zh-hans/ai-search) 输入「介绍 Telegram 游戏的英语频道」，也可以在[频道目录](https://tgfind.io/zh-hans/channels)按主题、地区或增长幅度筛选。
+2. **对照阅读量。** 缺少均值时，可以从各个频道选取发布时间相近的帖子，比较阅读量和互动率。仅凭订阅人数下降无法认定刷量。
+3. **回到原帖。** 沿着提及和转发记录查看原文。如果候选频道经常互相转载，投放前就要考虑受众可能重叠。
 
-## 为什么做 TGfind？
+<details>
+<summary><strong>更多截图</strong> · 首页、增长榜、AI 搜索和平台限制</summary>
 
-Telegram 已成为全球最重要的实时信息网络之一，覆盖突发新闻、区域动态、网络安全、科技、金融以及各类垂直社区。但想在 Telegram 上高效地查找和验证公开信息，实际体验却非常糟糕：
+[![TGfind 首页与搜索框](./assets/home-hero.png)](https://tgfind.io/zh-hans)
+[![近 7 天增长榜](./assets/live-rankings.png)](https://tgfind.io/zh-hans/channels)
+[![用自然语言查找频道](./assets/ai-search.png)](https://tgfind.io/zh-hans/ai-search)
+[![近期平台限制记录](./assets/bans-monitor.png)](https://tgfind.io/zh-hans/restrictions)
 
-- **找不到目标社区**：除非你已经知道准确的 `@username`，否则 Telegram 自带搜索很难帮你发现优质公开频道和群组。
-- **搜不到公开讨论**：原生客户端无法按时间范围、阅读量或转发热度跨频道检索公开内容。
-- **分不清真假活跃**：只看订阅人数很容易被刷粉、僵尸号或异常涨粉误导。
-- **看不清传播与封禁动态**：频道之间如何互相提及、引流，或者某频道何时在 iOS / Android 上被限制或封禁，缺乏系统追踪。
-- **跨语种调研门槛高**：面对俄语、波斯语、阿拉伯语、日韩语等不同地区的公开频道，理解与整理成本很高。
+</details>
 
-**TGfind 正是为了解决这些日常发现与调研痛点而生，且仅面向 Telegram 公开数据。**
+## 探索 Telegram 公开数据
 
----
+| 想做什么 | 从哪里开始 |
+| --- | --- |
+| 追踪话题或网址 | [搜索公开帖子](https://tgfind.io/zh-hans/posts)，限定时间范围，按阅读量、转发数或互动量排序。 |
+| 整理候选名单 | 浏览[频道](https://tgfind.io/zh-hans/channels)、[群组](https://tgfind.io/zh-hans/groups)和[机器人](https://tgfind.io/zh-hans/bots)，保存到收藏夹或导出 CSV。 |
+| 检查频道是否可用 | 查看[封禁与限制记录](https://tgfind.io/zh-hans/restrictions)，区分 iOS、Android 和全平台限制。 |
+| 创建频道 | 用[免费创作者工具](https://tgfind.io/zh-hans/tools)检查用户名是否可用，制作头像和横幅。 |
 
-## TGfind 解决的核心问题
+无需登录即可浏览榜单。[新注册账号](https://tgfind.io/zh-hans/register)可免费试用 Pro 版 30 天。
 
-### 1. 告别盲搜，高效发现全球公开社区
-收录覆盖 **190+ 国家与地区** 的 **160 万+** 公开 Telegram 频道、群组、机器人及 Mini Apps：
-- 支持按国家/地区、垂直分类、订阅规模、7 天 / 30 天增长趋势、官方认证与综合评级筛选。
-- 提供 **AI 智能搜索**，直接用自然语言描述你想要的目标受众、主题或语种即可匹配相关社区。
+## 技术架构
 
-![TGfind 实时生态排行榜](./assets/live-rankings.png)
+TGfind 仅索引 Telegram 公开数据，不读取私人聊天或私密群组。
 
-![TGfind AI 智能搜索](./assets/ai-search.png)
+- 多个采集节点分头获取新帖，系统保存订阅人数的历史快照，用于比较不同时段的增长情况。
+- 全文搜索可定位关键词和链接，AI 搜索可根据受众描述匹配频道。AI 频道摘要支持 10 种语言。
+- Cloudflare Workers 在边缘节点提供网页服务，R2 存储媒体资源。
 
-### 2. 实时检索公开讨论与热点动态
-当你需要了解某个事件、关键词或链接正在哪些公开社区被讨论时：
-- **公开帖子全文搜索**支持跨公开频道与群组检索内容。
-- 可按 24 小时、7 天、30 天筛选时间窗口，并按最新发布、阅读量、转发数或互动量排序。
+## 反馈与联系
 
-### 3. 追踪频道间的提及、转发与关联网络
-公开 Telegram 生态高度依赖频道间的互相转发与引用：
-- **流量来源与提及追踪**展示外部公开频道对目标频道的提及与转发情况（支持 24 小时 / 7 天 / 30 天 / 全部时间），并可直接溯源至原始帖子。
-- **相似社区推荐**帮助你从一个已知频道快速拓展发现同领域关联社区。
+本仓库用于产品介绍和公开反馈。应用源码未公开。
 
-![TGfind 流量来源与入站提及溯源](./assets/traffic-sources.png)
+[报告问题](https://github.com/songjian/TGfind/issues/new?template=bug-report.md) · [建议新功能](https://github.com/songjian/TGfind/issues/new?template=feature-request.md) · [提交收录](https://tgfind.io/zh-hans/submit)
 
-### 4. 识别假粉、异常刷量与高风险频道
-避免仅凭粉丝数误判频道质量：
-- 查看 7 天 / 30 天 / 90 天及历史全周期 **订阅增长曲线**、平均阅读量与互动率（**ERR / ERR24**）。
-- **订阅真实性与风险评估**综合异常低互动、大幅回撤、关系图谱孤立度、异常阅读分布等信号，帮助研究者和合作方快速识别可疑与假粉频道。
+由[宋健](https://songjian.org/)开发与维护 · [GitHub](https://github.com/songjian) · [X](https://x.com/songjian_dev) · [邮件](mailto:hi@songjian.org)
 
-![TGfind 频道数据分析、真假粉评估与订阅增长曲线](./assets/channel-analytics.png)
-
-### 5. 监控频道封禁与平台限制变化
-公开频道经常面临区域限制或平台封禁：
-- **封禁与限制动态监控**追踪近期在 iOS、Android 或全平台被限制，以及被封禁/删除的公开频道、群组与机器人，记录发现时间与原因。
-
-![TGfind 频道封禁与平台限制实时监控](./assets/bans-monitor.png)
-
-### 6. 打破语言障碍，高效管理研究清单
-- 支持 **10 种语言**界面与 **AI 多语种摘要与深度诊断**（英语、简体中文、俄语、波斯语、阿拉伯语、日语、韩语、越南语、西班牙语、葡萄牙语，阿拉伯语与波斯语原生支持 RTL 镜像布局）。
-- 支持将目标社区整理到 **自定义收藏夹（Collections）**（可私密管理或公开分享），并支持导出结构化 **CSV** 便于离线分析。
-
----
-
-## 适用人群
-
-- **OSINT 研究员、情报分析师与记者**：梳理公开 Telegram 生态、追踪入站提及与传播源、监控封禁动态、开展跨语种公开情报调研。
-- **品牌合作与增长团队**：在合作或投放前核验频道真实活跃度、受众画像与风险信号。
-- **社区运营者与创作者**：摆脱垃圾信息干扰，高效发现高质量频道、群组与机器人，并免费使用全套创作者工具（[用户名可用性检查](https://tgfind.io/zh-hans/tools/telegram-username-checker)、[AI 横幅制作](https://tgfind.io/zh-hans/tools/ai-banner-maker)、[频道 Logo 制作](https://tgfind.io/zh-hans/tools/channel-logo-maker)、[标题与简介生成](https://tgfind.io/zh-hans/tools/channel-title-description-generator)）。
-
----
-
-## 线上规模与工程概览
-
-- **线上规模**：持续索引覆盖 **190+** 国家/地区的 **160 万+** 公开社区，日均承载 **8 万+ 真实 PV** 与 **300 万+ 请求**。
-- **云边协同交付**：基于 Cloudflare Workers 与 R2 构建全球边缘分发架构，原生支持 10 语种与 RTL 低延迟访问。
-- **搜索与数据智能**：融合全文检索与自然语言 AI 语义发现、10 语种自动化 AI 摘要、跨频道提及流量图谱与 `ERR / ERR24` 真假粉风险建模。
-- **架构与维护**：由 [@songjian](https://github.com/songjian) 主导架构与持续维护。
-
----
-
-## 数据边界与试用说明
-
-- **仅限公开数据**：TGfind 严格聚焦于公开可访问的 Telegram 频道、群组、机器人与公开帖子，不涉及任何私人聊天或私密群组。
-- **轻松体验**：访问 [tgfind.io](https://tgfind.io) 即可直接浏览目录与榜单；新注册账号默认获赠 **30 天免费 Pro 试用**，可体验深度分析、公开帖子搜索、流量来源与封禁追踪等功能。
-
----
-
-## 反馈与建议
-
-如果你有希望支持的研究场景、发现漏收录的公开频道，或有任何产品建议：
-
-- **提交漏收录的公开频道/群组/机器人**：[tgfind.io/zh-hans/submit](https://tgfind.io/zh-hans/submit)
-- **功能建议与问题反馈**：直接在本仓库提交 Issue
-- **关注动态 / 私信交流**：X（Twitter）[@songjian_dev](https://x.com/songjian_dev)
+相关项目 · [Telefast](https://telefast.org/) 提供 Telegram 公开数据的分布式采集与同步服务。
